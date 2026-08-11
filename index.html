@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Қамқор Білім</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" /><link rel="stylesheet" href="subject-tasks.css" /><link rel="stylesheet" href="home.css" /><link rel="stylesheet" href="sos.css" /><link rel="stylesheet" href="vivid-theme.css" /><link rel="stylesheet" href="rainbow-theme.css" />
+</head>
+<body>
+  <main id="loginScreen" class="login-screen">
+    <section class="login-art"><div class="brand"><span class="brand-mark">♥</span><span>Қамқор <b>Білім</b><small>Бірге үйренеміз, бірге өсеміз!</small></span></div><div class="art-copy"><span class="pill">Инклюзивті білім беру</span><h1>Әр балаға<br /><em>жарқын</em> оқу жолы</h1><p>Өзіңе ыңғайлы қарқынмен білім ал. Біз әр қадамыңда жаныңдамыз.</p></div><div class="kids">👧 <span>🧩</span> 👦</div></section>
+    <section class="login-card-wrap"><form id="loginForm" class="login-card"><div class="welcome-icon">👋</div><h2>Қош келдің!</h2><p>Жеке оқу кеңістігіңе кіру үшін мәліметтерді толтыр.</p><label>Аты-жөнің<input id="studentName" required placeholder="Мысалы, Аружан Серікқызы" /></label><label>Қолдау қажеттілігі<select id="diagnosis" required><option value="">Өзіңе ыңғайлы нұсқаны таңда</option><option>Жалпы қолдау</option><option>Есту бойынша қолдау</option><option>Көру бойынша қолдау</option><option>Сөйлеу және тілдік қолдау</option><option>Қозғалыс белсенділігі бойынша қолдау</option><option>Оқу мен зейінге қолдау</option></select></label><button type="submit" class="primary">Оқу жолымды бастау <span>→</span></button><small class="privacy">🔒 Мәліметтерің қауіпсіз сақталады</small></form></section>
+  </main>
+
+  <main id="app" class="new-app hidden">
+    <header class="topbar"><a class="brand"><span class="brand-mark">♥</span><span>Қамқор <b>Білім</b><small>Сенің жеке оқу кеңістігің</small></span></a><div class="topbar-actions"><div class="score-chip"><span>★</span><div><b id="pointsValue">0</b><small>жиналған ұпай</small></div></div><div class="profile"><span class="avatar">👧🏻</span><div><b id="profileName">Аружан</b><small id="profileGrade">Оқушы</small></div></div></div></header>
+    <section class="welcome"><div><span class="eyebrow">БҮГІНГІ ОҚУ КҮНІ</span><h1>Сәлем, <span id="displayName">Аружан</span>! <i>👋</i></h1><p>Бір кішкентай қадам — үлкен жетістікке бастайды.</p></div><div class="welcome-stars">✦　☀　✦</div></section>
+    <section class="main-grid">
+      <section class="subjects-section"><div class="section-heading"><div><span class="eyebrow">ОҚУ ЖОЛЫ</span><h2>Пәндер мен деңгейлер</h2><p>Әр пәнде 5 деңгей бар. Бір деңгейдегі 5 сұрақты аяқтасаң, келесісі ашылады.</p></div></div><div id="path" class="subject-grid">
+        <button class="subject-card math-card" data-subject="math"><span class="card-icon">🔢</span><span><b>Математика</b><small>5 деңгей • сандар әлемі</small></span><i>→</i></button>
+        <button class="subject-card language-card" data-subject="language"><span class="card-icon">Әә</span><span><b>Қазақ тілі</b><small>5 деңгей • тіл әлемі</small></span><i>→</i></button>
+        <button class="subject-card reading-card" data-subject="reading"><span class="card-icon">📖</span><span><b>Оқу</b><small>5 деңгей • мәтін әлемі</small></span><i>→</i></button>
+        <button class="subject-card world-card" data-subject="world"><span class="card-icon">🌍</span><span><b>Қоршаған әлем</b><small>5 деңгей • зерттеу</small></span><i>→</i></button>
+        <button class="subject-card art-card" data-subject="art"><span class="card-icon">🎨</span><span><b>Шығармашылық</b><small>5 деңгей • қиял әлемі</small></span><i>→</i></button>
+	<button class="subject-card art-card" data-subject="art"><span class="card-icon">🖥️</span><span><b>Цифрлық сауаттылық</b><small>5 деңгей • қиял әлемі</small></span><i>→</i></button>
+
+      </div></section>
+      <aside id="ai" class="ai-panel"><div class="ai-orb">✦</div><span class="eyebrow">ЖИ-КӨМЕКШІ</span><h2>Мен сенің<br /><em>оқу серігіңмін</em></h2><p>Түсінбеген тақырыбыңды жаз. Мен қарапайым тілмен түсіндіріп беремін.</p><div id="aiMessages" class="ai-messages"><p>Сәлем! Қай пәннен көмек керек? 💜</p></div><div class="ai-actions"><button data-ai-prompt="Математиканы түсіндір">Математика</button><button data-ai-prompt="Маған жігер бер">Жігер бер</button></div><div class="ai-input"><input id="aiInput" placeholder="Сұрағыңды жаз..." /><button id="aiSend" aria-label="Жіберу">↑</button></div></aside>
+    </section>
+    <section id="program" class="program-card"><div class="program-illustration">🧑🏻‍💻</div><div><span class="eyebrow">ЖЕКЕ БАҒДАРЛАМА</span><h2>Саған ыңғайлы оқу бағыты</h2></div><div class="program-tags"><span>✦ Қолдау</span><span>♥ Мотивация</span><span>♿ Қолжетімділік</span></div></section>
+    <section class="progress-card"><div><span class="eyebrow">МЕНІҢ ПРОГРЕСІМ</span><h2>Жетістік баспалдағы</h2><p>Әр орындалған деңгей сені келесі сатыға жақындатады.</p></div><div id="stairs" class="stairs"><span class="step active">1</span><span class="step">2</span><span class="step">3</span><span class="step">4</span><span class="step">5</span><span class="finish">🏆</span></div></section>
+    <footer>Сенің қабілетің шексіз! Біз сені қолдаймыз! 💜</footer>
+  </main>
+
+  <div id="subjectModal" class="modal hidden"><div class="subject-modal-content level-modal"><button class="close-subject close">×</button><div id="subjectHeading" class="subject-heading"></div><p id="subjectDescription"></p><div id="subjectTasks" class="subject-tasks"></div></div></div>
+  <div id="exerciseModal" class="modal hidden"><div class="exercise-modal-content"><button class="close-exercise close">×</button><button id="backToSubject" class="back-button">← Деңгейлерге оралу</button><span id="exerciseLabel" class="exercise-label">1-деңгей • 1/5 сұрақ</span><h2 id="exerciseTitle"></h2><p id="exerciseQuestion"></p><div id="exerciseAnswers" class="exercise-answers"></div><p id="exerciseResult" class="exercise-result"></p><button id="checkAnswer" class="primary">Жауабымды тексеру</button></div></div>
+  <button id="sosButton" class="sos-button">SOS <span>Көмек</span></button>
+  <div id="sosModal" class="modal hidden"><div class="sos-modal-content"><button id="closeSos" class="close">×</button><span>🆘 ШҰҒЫЛ КӨМЕК</span><h2>Ата-анаға хабарласу</h2><p id="sosModalText">Қоңырау шалу үшін телефон құрылғысын пайдаланыңыз.</p><a id="callParent" class="primary call-parent" href="#">Қоңырау шалу</a></div></div>
+  <div id="supportModal" class="modal hidden"><div class="support-modal-content"><button class="close-support close">×</button><span>💜 Біз сенің жаныңдамыз</span><h2 id="supportTitle">Саған қолдау керек пе?</h2><p>Қаласаң, не болғанын жазып жібер — мұғалімің немесе ата-анаң саған көмектесе алады.</p><div class="contact-fields"><label>Ата-ананың нөмірі<input id="parentPhone" type="tel" placeholder="+7 700 000 00 00" /></label><label>Мұғалімнің нөмірі<input id="teacherPhone" type="tel" placeholder="+7 700 000 00 00" /></label></div><textarea id="supportMessage" placeholder="Өз ойыңды осында жаз..."></textarea><p id="supportResult" class="support-result"></p><button id="sendSupport" class="primary">Хабарлама жіберу</button></div></div>
+  <section class="camera-widget" aria-label="Көңіл күйді бақылау"><button id="cameraToggle" class="camera-toggle" aria-expanded="false">📷</button><div id="cameraPanel" class="camera-panel hidden"><button id="closeCamera" class="close-camera" aria-label="Жабу">×</button><h3>Көңіл күйімді белгілеймін</h3><video id="cameraVideo" autoplay muted playsinline></video><p id="cameraStatus">Камера өшірулі. Қосқың келсе, рұқсат бер.</p><button id="enableCamera" class="camera-enable">Камераны қосу</button><div class="mood-check"><b>Қазір өзіңді қалай сезініп тұрсың?</b><div class="mood-options"><button class="mood-btn mood-great" data-mood="great"><span>😄</span>Көңілді</button><button class="mood-btn mood-okay" data-mood="okay"><span>🙂</span>Бейтарап</button><button class="mood-btn mood-sad" data-mood="sad"><span>😔</span>Көңілсіз</button></div></div></div></section>
+  <script src="app.js"></script>
+</body></html>
